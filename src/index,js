@@ -1,0 +1,47 @@
+// Definição da classe Heroi
+class Heroi {
+  constructor(nome, idade, tipo) {
+    this.nome = nome;
+    this.idade = idade;
+    this.tipo = tipo;
+  }
+
+  atacar() {
+    let ataque;
+
+    switch (this.tipo) {
+      case "mago":
+        ataque = "usou magia";
+        break;
+      case "guerreiro":
+        ataque = "usou espada";
+        break;
+      case "monge":
+        ataque = "usou artes marciais";
+        break;
+      case "ninja":
+        ataque = "usou shuriken";
+        break;
+      default:
+        ataque = "usou um ataque indefinido";
+    }
+
+    console.log(`O ${this.tipo} atacou usando ${ataque}`);
+  }
+}
+
+// Exemplos de uso da classe
+let heroiMago = new Heroi("Merlin", 150, "mago");
+heroiMago.atacar();
+
+let heroiGuerreiro = new Heroi("Arthur", 30, "guerreiro");
+heroiGuerreiro.atacar();
+
+let heroiMonge = new Heroi("Bruce", 45, "monge");
+heroiMonge.atacar();
+
+let heroiNinja = new Heroi("Hattori", 25, "ninja");
+heroiNinja.atacar();
+
+let heroiOutro = new Heroi("Desconhecido", 40, "cavaleiro");
+heroiOutro.atacar();
